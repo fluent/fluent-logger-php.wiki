@@ -70,3 +70,31 @@ array("a", "b", "c");
 /* don't put spaces within parentheses */
 array( "a", "b", "c" );
 ````
+
+## DocComment
+
+methods requires doc comment. class should have one.
+
+````
+    /**
+     * <Summary>
+     *
+     * [Description]
+     *
+     * @param <Type> <VarName> <Explanation>
+     * @return <Type> <Explanation>
+     */
+    public function doExec($handle)
+    {
+        foreach ($this->array as $obj) {
+            /* @var <Type> $obj <Explanation> (this makes IDE friendly) */
+        }
+    }
+````
+
+fluent-logger-php uses Symfony2 line @api annotation.
+@api means: this signature will not change on this minor version.
+
+# Version
+
+<Major>.<Minor>.<Fix>

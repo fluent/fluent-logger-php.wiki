@@ -1,5 +1,24 @@
 # Coding Standards
 
+## PHP Tag
+
+use php tag. don't use others.
+
+````
+<?php
+
+// don't need end tag.
+````
+
+these tags are not allowed.
+````
+<?
+?>
+<script type="php">
+</script>
+...
+````
+
 ## Indent
 
 4 spaces. do not use tab.
@@ -97,4 +116,7 @@ fluent-logger-php uses Symfony2 line @api annotation.
 
 # Version
 
+````
 <Major>.<Minor>.<Fix>
+````
+

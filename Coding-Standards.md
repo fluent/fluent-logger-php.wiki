@@ -51,6 +51,12 @@ abc ();
 if (true) {
 
 }
+
+/* need space */
+if(true){
+
+}
+
 ````
 
 ## within cases

@@ -112,8 +112,10 @@ methods requires doc comment. class should have one.
     }
 ````
 
-fluent-logger-php uses Symfony2 line @api annotation.
-@api means: this signature will not change on this minor version.
+fluent-logger-php uses Symfony2 like @api annotation.
+
+- @api means:
+this method signature will be keep this minor version.
 
 # Version
 

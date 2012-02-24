@@ -7,7 +7,23 @@
 ## Left braces placement
 
 function and class declaration: next line
+
+````
+class A
+{ // <- next line
+    function abc()
+    { // <- next line
+    }
+}
+````
+
 Others : end of line
+
+````
+if (true) { // putting left brace to end of line.
+
+}
+````
 
 ## Spaces
 

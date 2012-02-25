@@ -1,6 +1,6 @@
 # Home
 
-# New developers on boarding guide
+# New developers on boarding
 
 - [[Coding Standards]]
 - [[How to contribute]]

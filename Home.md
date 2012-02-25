@@ -1,1 +1,0 @@
-Welcome to the fluent-logger-php wiki!

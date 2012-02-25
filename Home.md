@@ -13,7 +13,7 @@
 
 feel free to ask about fluent-logger-php via IRC.
 
-# Fluent-Logger-PHP network stance
+# Fluent-Logger-PHP attitude
 
 You know PHP doesn't have threads. this means fluent-logger-php does not buffering or scheduled network communication.
 this is the most big restriction of this library. Basically, PHP Application run under the Apache2 and we expects all of

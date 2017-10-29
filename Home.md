@@ -3,7 +3,6 @@
 # New developers on boarding
 
 - [[Coding Standards]]
-- [[How to contribute]]
 
 # IRC Channel
 

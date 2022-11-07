@@ -4,13 +4,6 @@
 
 - [[Coding Standards]]
 
-# IRC Channel
-
-````
-#fluent-php@freenode
-````
-
-feel free to ask about fluent-logger-php via IRC.
 
 # Fluent-Logger-PHP attitude
 

@@ -1,10 +1,5 @@
 # Home
 
-# New developers on boarding
-
-- [[Coding Standards]]
-
-
 # Fluent-Logger-PHP attitude
 
 You know PHP doesn't have threads. this means fluent-logger-php does not buffering or scheduled network communication.
